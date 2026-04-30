@@ -1,0 +1,419 @@
+:root {
+    --prussian-blue: #0b132bff;
+    --space-indigo: #1c2541ff;
+    --dusk-blue: #3a506bff;
+    --tropical-teal: rgb(39, 100, 99);
+    --neon-ice: #6fffe9ff;
+    --parchment: #f8f7f6;
+    --font1: "Audiowide", sans-serif;
+    --font2: "Montserrat", sans-serif;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: var(--font2);
+}
+
+body {
+    background-color: var(--prussian-blue);
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.pageIntro {
+    width: 100;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.introVidoeDiv {
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.pageIntro video {
+    width: 100%;
+}
+
+.introVideoCover {
+    width: 100%;
+    height: 100vh;
+    background: #06102491;
+    position: absolute;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.introVideoCard{
+    width: 50%;
+    height: 60vh;
+    background-color: rgba(0, 0, 0, 0.482);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--neon-ice);
+    font-size: 5vw;
+}
+.introVideoCard img{
+    width: 50%;
+}
+.introVideoCard h1{
+    font-size: 7vw;
+}
+.introVideoCardList{
+    width: 80%;
+    height: 10vh;
+    font-size:clamp(15px,2vw,4vw);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-transform: capitalize;
+    color: var(--dusk-blue);
+}
+.introVideoCardList a{
+    text-decoration: none;
+    width: 25%;
+    text-align: center;
+    color: var(--neon-ice);
+    transition: 0.5s;
+    cursor: pointer;
+}
+.introVideoCardList a:hover{
+    transform: scale(1.1);
+    background-color: var(--tropical-teal);
+    color: var(--prussian-blue);
+}
+.overviewPage{
+    width: 100%;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--parchment);
+}
+.overviewCard{
+    width: 90%;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    font-size: clamp(13px,1.3vw,4vw);
+    
+}
+.overviewCard h2{
+    color: var(--neon-ice);
+}
+.overviewCompare{
+    width: 90%;
+    height: 75vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 5vh;
+    font-size: clamp(13px,1.3vw,4vw);
+}
+.overviewCompareColumn{
+    width: 45%;
+    height: 70vh;
+    /* background-color: burlywood; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.overviewCompareColumn h2{
+    width: 100%;
+    color: var(--neon-ice);
+}
+.toolsPage{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.toolsPageContainter{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+.toolCard{
+    width: 19%;
+    height: 90vh;
+    background-color: var(--tropical-teal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+    position: relative;
+    transition-delay: 0.2s;
+    overflow: hidden;
+}
+.toolCard h3{
+    width: 100%;
+    height: 90vh;
+    writing-mode: vertical-rl;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3vw; 
+    transition: 0.5s;
+    color: var(--neon-ice);
+    position: absolute;
+    background-color: var(--tropical-teal);
+    z-index: 10;
+}
+.toolsPageContainter:hover .toolCard{
+    width: 0;
+    opacity: 0;
+}
+.toolsPageContainter .toolCard:hover{
+    width: 95%;
+    opacity: 1;
+}
+.toolCard:hover h3{
+    opacity: 0.1;
+    transform: translateX(-100%);
+}
+.toolCardImg{
+    width: 60%;
+    height: 90vh;
+    background-color: var(--prussian-blue);
+    background-position:0% 0%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.toolCard:hover .toolCardImg{
+    opacity: 1;
+}
+.toolCardAbout{
+    width: 40%;
+    height: 90vh;
+    background-color:var(--prussian-blue);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+    font-size: clamp(13px,1.3vw,4vw);
+
+
+}
+.textgeneration{
+    background-image: url("./textGeneration.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imageGeneration{
+    background-image: url("./imageGeneration.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.musicGeneration{
+    background-image: url("./musicGeneration.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.musicGeneration audio{
+    width: 100%;
+    height: 90vh;
+}
+.codeGeneration{
+    background-image: url("./codeGeneration.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.toolCardAbout h4{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: capitalize;
+    font-size: 5vh;
+    color: var(--neon-ice);
+
+}
+.toolCardAbout p{
+    width: 90%;
+    margin-bottom: 2vh;
+    color: var(--parchment);
+}
+.toolCardAbout span{
+    width: 90%;
+    margin-bottom: 2vh;
+    background-color: var(--neon-ice);
+}
+.toolCardExampleLogosContainer{
+    width: 90%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.toolCardExampleLogosContainer a{
+    text-decoration: none;
+    background-color: var(--dusk-blue);
+    color: var(--neon-ice);
+    width: 30%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+.toolCardExampleLogosContainer a:hover{
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+}
+.toolCardImg video{
+    width: 100%;
+    height: 90vh;
+}
+.examplesPage{
+    width: 100%;
+    height: 200vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.examplesTitle{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--parchment);
+    font-size: clamp(20px,3vw,4vw);
+}
+.exampleCard{
+    width: 45%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3vh;
+    border: 1px solid var(--neon-ice);
+    overflow: hidden;
+    color: var(--neon-ice);
+}
+.examplesPage img{
+    height: 50vh;
+}
+.examplesPage video{
+    height: 50vh;
+}
+.ex1,.ex2,.ex3,.ex4,.ex5,.ex6{
+    position: relative;
+}
+.ex1::after{
+    content: "Generate Image";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ex2::after{
+    content: "Generate Presentation";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ex3::after{
+    content: "Generate  Video";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ex4::after{
+    content: "Generate Music";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ex5::after{
+    content: "Upscale Image";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ex6::after{
+    content: "Remove Background";
+    width: 100%;
+    height: 5vh;
+    font-size: 1.5vw;
+    background-color: var(--neon-ice);
+    color: var(--prussian-blue);
+    position: absolute;
+    top:0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
